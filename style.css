@@ -1,0 +1,74 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+h1, h2 {
+    color: #003e5e;
+    text-align: center;
+}
+
+/* Hero section */
+.hero {
+    background-color: #0094d2;
+    color: white;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+.get-started-btn {
+    background-color: #ffffff;
+    color: #0094d2;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.get-started-btn:hover {
+    background-color: #007bb2;
+    color: white;
+}
+
+/* Content section */
+.content {
+    padding: 20px;
+    background-color: #ffffff;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+.content ol {
+    padding-left: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #003e5e;
+    color: white;
+}
+
+/* Mobile responsive styles */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .get-started-btn {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+}
